@@ -9,6 +9,9 @@
 
 #include "ksaneoptionwidget.h"
 
+// KDE includes
+#include <KLocalizedString>
+
 // Qt includes
 #include <QSlider>
 #include <QDoubleSpinBox>
@@ -58,8 +61,8 @@ public Q_SLOTS:
     void setValue(const QVariant &value);
     void setRange(double min, double max);
     void setStep(double step);
-    /** Set the unit */
-    void setSuffix(const QString &text);
+    /** Set the spinbox format string, with %v as the placeholder for the value */
+    void setFormat(const KLocalizedString &format);
 
 private Q_SLOTS:
 

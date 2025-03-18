@@ -10,14 +10,13 @@
 
 #include "ksaneoptionwidget.h"
 
-class QSlider;
+// Qt includes
+#include <QSlider>
+#include <QSpinBox>
 
 /**
   *@author Kåre Särs
   */
-
-class KPluralHandlingSpinBox;
-class KLocalizedString;
 
 namespace KSaneIface
 {
@@ -56,10 +55,6 @@ public Q_SLOTS:
     void setValue(const QVariant &val);
     void setRange(int min, int max);
     void setStep(int);
-    /** Set the unit */
-    void setSuffix(const KLocalizedString &text);
-
-
 
 private Q_SLOTS:
 
@@ -76,10 +71,11 @@ Q_SIGNALS:
     void valueChanged(const QVariant &val);
 
 private:
-    void initSlider(int minValue, int maxValue, int stepValue);
-    QSlider   *m_slider;
-    KPluralHandlingSpinBox  *m_spinb;
     int        m_step;
+    void initSlider(int minValue, int maxValue, int stepValue);
+
+    QSlider   *m_slider;
+    QSpinBox  *m_spinb;
 };
 
 }  // NameSpace KSaneIface

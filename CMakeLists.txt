@@ -12,7 +12,7 @@ message(STATUS "-------------------------------------------")
 message(STATUS "Starting CMake configuration for: libksane")
 
 set(QT_REQUIRED_VERSION "6.4.0")
-set(KF_MIN_VERSION "6.0.0")
+set(KF_MIN_VERSION "6.5.0")
 
 # ECM setup (Extended Cmake Modules)
 include(FeatureSummary)

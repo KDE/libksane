@@ -9,7 +9,7 @@
 
 //KDE includes
 
-#include <KLocalizedString>
+#include <KLocalization>
 
 #define FLOAT_MULTIP 32768.0
 #define TO_DOUBLE(v) (static_cast<double>(v) / FLOAT_MULTIP)
@@ -33,35 +33,35 @@ LabeledFSlider::LabeledFSlider(QWidget *parent, KSaneCore::Option *option)
     double stepValue = option->stepValue().toDouble();
     initFSlider(minValue, maxValue , stepValue);
 
-    QString unitSuffix;
+    KLocalizedString spinboxFormat;
     KSaneCore::Option::OptionUnit unit = option->valueUnit();
     switch (unit) {
     case KSaneCore::Option::UnitPixel:
-        unitSuffix = i18nc("Double numbers. SpinBox parameter unit", " Pixels");
+        spinboxFormat = ki18nc("@label:spinbox, pixels", "%v pixels");
         break;
     case KSaneCore::Option::UnitBit:
-        unitSuffix = i18nc("Double numbers. SpinBox parameter unit", " Bits");
+        spinboxFormat = ki18nc("@label:spinbox, bits", "%v bits");
         break;
     case KSaneCore::Option::UnitMilliMeter:
-        unitSuffix = i18nc("Double numbers. SpinBox parameter unit (Millimeter)", " mm");
+        spinboxFormat = ki18nc("@label:spinbox, millimeters", "%v mm");
         break;
     case KSaneCore::Option::UnitDPI:
-        unitSuffix = i18nc("Double numbers. SpinBox parameter unit (Dots Per Inch)", " DPI");
+        spinboxFormat = ki18nc("@label:spinbox, dots per inch", "%v DPI");
         break;
     case KSaneCore::Option::UnitPercent:
-        unitSuffix = i18nc("Double numbers. SpinBox parameter unit (Percentage)", " %");
+        spinboxFormat = ki18nc("@label:spinbox, percentage", "%v%");
         break;
     case KSaneCore::Option::UnitMicroSecond:
-        unitSuffix = i18nc("Double numbers. SpinBox parameter unit (Microseconds)", " µs");
+        spinboxFormat = ki18nc("@label:spinbox, microsecond", "%v µs");
         break;
     case KSaneCore::Option::UnitSecond:
-        unitSuffix = i18nc("SpinBox parameter unit (seconds), float", " s");
+        spinboxFormat = ki18nc("@label:spinbox, second", "%v s");
         break;
     default:
-        unitSuffix = QString();
+        spinboxFormat = ki18n("%v");
         break;
     }
-    setSuffix(unitSuffix);
+    setFormat(spinboxFormat);
 
     setLabelText(option->title());
     setToolTip(option->description());
@@ -95,6 +95,7 @@ void LabeledFSlider::initFSlider(double minValue, double maxValue, double stepVa
     m_spinb->setMinimum(minValue);
     m_spinb->setMaximum(maxValue);
     m_spinb->setSingleStep(m_fstep);
+
     int decimals = 0;
     double tmp_step = m_fstep;
     while (tmp_step < 1) {
@@ -104,9 +105,9 @@ void LabeledFSlider::initFSlider(double minValue, double maxValue, double stepVa
             break;
         }
     }
+
     m_spinb->setDecimals(decimals);
     m_spinb->setValue(maxValue);
-    //m_spinb->setMinimumWidth(m_spinb->sizeHint().width()+35);
     m_spinb->setMinimumWidth(m_spinb->sizeHint().width());
     m_spinb->setAlignment(Qt::AlignRight);
     m_spinb->setValue(minValue);
@@ -138,9 +139,10 @@ double LabeledFSlider::step() const
     return m_fstep;
 }
 
-void LabeledFSlider::setSuffix(const QString &text)
+void LabeledFSlider::setFormat(const KLocalizedString &format)
 {
-    m_spinb->setSuffix(text);
+    KLocalization::setupSpinBoxFormatString(m_spinb, format);
+    m_spinb->setMinimumWidth(m_spinb->sizeHint().width());
 }
 
 void LabeledFSlider::setRange(double min, double max)
