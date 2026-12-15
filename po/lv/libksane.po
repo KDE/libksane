@@ -6,13 +6,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libksane\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-02-01 18:48+0000\n"
-"PO-Revision-Date: 2024-10-14 13:45+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -70,7 +71,7 @@ msgstr "ADF"
 #: i18n-hplip.cpp:11
 #, kde-format
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: i18n-hplip.cpp:12
 #, kde-format
@@ -108,7 +109,8 @@ msgstr "Masveida skenēšana"
 #: i18n-hplip.cpp:20
 #, kde-format
 msgid "Enables continuous scanning with automatic document feeder (ADF)."
-msgstr "Veic nepārtrauktu skenēšanu no automātiskā dokumentu padevēja (ADF)."
+msgstr ""
+"Ieslēdz nepārtrauktu skenēšanu ar automātisko dokumentu padevēju (ADF)."
 
 #: i18n-hplip.cpp:21
 #, kde-format
@@ -118,7 +120,7 @@ msgstr "Duplekss"
 #: i18n-hplip.cpp:22
 #, kde-format
 msgid "Enables scanning on both sides of the page."
-msgstr "Skenē abas lapas puses."
+msgstr "Ieslēdz skenēšanu abās lapas pusēs."
 
 #: i18n-hplip.cpp:23
 #, kde-format
@@ -136,8 +138,8 @@ msgid ""
 "Selects how the scanned image length is measured and reported, which is "
 "impossible to know in advance for scrollfed scans."
 msgstr ""
-"Norāda kā mērīt un pierakstīt skenētā attēla garumu, ko nav iespējams "
-"iepriekš noteikt, skenējot ar lapu ievilcēju."
+"Norāda, kā mērīt un paziņot skenētā attēla garumu, ko nav iespējams iepriekš "
+"noteikt, skenējot ar lapu ievilcēju."
 
 #: i18n-hplip.cpp:27
 #, kde-format
@@ -177,11 +179,10 @@ msgid ""
 "systems scanner setup.<br>For details about SANE see the <a href='http://www."
 "sane-project.org/'>SANE homepage</a>.</html>"
 msgstr ""
-"<html>SANE („Scanner Access Now Easy“ ('skenera piekļuve tagad ir "
-"vienkāršāka')) sistēma neatrada nevienu ierīci.<br>Pārbaudiet, vai skeneris "
-"ir pievienots un ieslēgts<br>vai apskatiet sistēmas skenera sagatavošanas "
-"instrukciju.<br>Vairāk informācijas par SANE var redzēt <a href='http://www."
-"sane-project.org/'>SANE mājaslapām</a>.</html>"
+"<html>SANE („Scanner Access Now Easy“) sistēma neatrada nevienu ierīci."
+"<br>Pārbaudiet, vai skeneris ir pievienots un ieslēgts<br>vai pārbaudiet "
+"sistēmas skenera iestatījumus.<br>Vairāk informācijas par SANE skatiet <a "
+"href='http://www.sane-project.org/'>SANE mājaslapā</a>.</html>"
 
 #: ksanedevicedialog.cpp:58
 #, kde-format
@@ -191,7 +192,7 @@ msgstr "Pārlādēt ierīču sarakstu"
 #: ksanedevicedialog.cpp:82
 #, kde-format
 msgid "Looking for devices. Please wait."
-msgstr "Meklē ierīces, uzgaidiet!"
+msgstr "Meklē ierīces. Lūdzu, uzgaidiet."
 
 #: ksanedevicedialog.cpp:117
 #, kde-format
@@ -216,7 +217,7 @@ msgstr "Tālināt"
 #: ksaneviewer.cpp:115 ksanewidget.cpp:100
 #, kde-format
 msgid "Zoom to Selection"
-msgstr "Ietilpināt iezīmēto"
+msgstr "Tālummainīt līdz atlasei"
 
 #: ksaneviewer.cpp:118 ksanewidget.cpp:106
 #, kde-format
@@ -226,7 +227,7 @@ msgstr "Ietilpināt attēlu"
 #: ksaneviewer.cpp:121 ksanewidget.cpp:112
 #, kde-format
 msgid "Clear Selections"
-msgstr "Notīrīt iezīmējumus"
+msgstr "Notīrīt atlases"
 
 #: ksanewidget.cpp:60
 #, kde-format
@@ -236,12 +237,12 @@ msgstr "Gaida skenēšanas sākšanos."
 #: ksanewidget.cpp:73
 #, kde-format
 msgid "Cancel current scan operation"
-msgstr "Pārtraukt skenēšanas operāciju"
+msgstr "Atcelt pašreizējo skenēšanu"
 
 #: ksanewidget.cpp:123
 #, kde-format
 msgid "Scan Preview Image (%1)"
-msgstr "Skenēt priekšapskates attēlu (%1)"
+msgstr "Skenēt priekšskatījuma attēlu (%1)"
 
 #: ksanewidget.cpp:124
 #, kde-format
@@ -252,7 +253,7 @@ msgstr "Priekšskatīt"
 #: ksanewidget.cpp:129
 #, kde-format
 msgid "Scan Final Image (%1)"
-msgstr "Skenēt beigu attēlu (%1)"
+msgstr "Skenēt galīgo attēlu (%1)"
 
 #: ksanewidget.cpp:130
 #, kde-format
@@ -283,7 +284,7 @@ msgstr "Šim resursam nepieciešama autentificēšana: %1"
 #: ksanewidget_p.cpp:407
 #, kde-format
 msgid "Scan Area Size"
-msgstr "Skenēt laukuma izmēru"
+msgstr "Skenēšanas laukuma izmērs"
 
 #: ksanewidget_p.cpp:412
 #, kde-format
@@ -328,7 +329,7 @@ msgid ""
 "table)."
 msgstr ""
 "Gamma korekcijas tabula. Krāsu režīmā šī opcija vienādā mērā ietekmē "
-"sarkanu, zaļo un zilo kanālu (proti, tā ir intensitātes gamma tabula)."
+"sarkano, zaļo un zilo kanālu (proti, tā ir intensitātes gamma tabula)."
 
 #: ksanewidget_p.cpp:502
 #, kde-format
@@ -350,7 +351,7 @@ msgstr "Negatīvs"
 #: ksanewidget_p.cpp:1050
 #, kde-format
 msgid "Next scan starts in %1 s."
-msgstr "Nākamā skenēšana sākas pēc %1 sek."
+msgstr "Nākamā skenēšana sākas pēc %1 s."
 
 #: ksanewidget_p.cpp:1063
 #, kde-format
@@ -427,7 +428,7 @@ msgstr "%1 µs"
 #, kde-format
 msgctxt "Parameter and Unit (seconds)"
 msgid "%1 s"
-msgstr "%1 sek."
+msgstr "%1 s"
 
 #: widgets/labeledcombo.cpp:176 widgets/labeledcombo.cpp:207
 #, kde-format
@@ -438,7 +439,7 @@ msgstr "%1"
 #, kde-format
 msgctxt "Label for button to reset text in a KLineEdit"
 msgid "Reset"
-msgstr "Atstatīt"
+msgstr "Atiestatīt"
 
 #: widgets/labeledentry.cpp:54
 #, kde-format
@@ -486,7 +487,7 @@ msgstr " µs"
 #, kde-format
 msgctxt "SpinBox parameter unit (seconds), float"
 msgid " s"
-msgstr " sek."
+msgstr " s"
 
 #: widgets/labeledgamma.cpp:43
 #, kde-format
