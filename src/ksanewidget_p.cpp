@@ -864,7 +864,22 @@ void KSaneWidgetPrivate::previewScanDone(KSaneCore::Interface::ScanStatus status
     m_previewViewer->zoom2Fit();
 
     if (status != KSaneCore::Interface::ErrorGeneral && m_autoSelect) {
+        if (m_optTlX != nullptr) {
+            m_optTlX->setValue(0);
+        }
+        if (m_optTlY != nullptr) {
+            m_optTlY->setValue(0);
+        }
+        if (m_optBrX != nullptr) {
+            m_optBrX->setValue(m_optBrX->maximumValue());
+        }
+        if (m_optBrY != nullptr) {
+            m_optBrY->setValue(m_optBrY->maximumValue());
+        }
         m_previewViewer->findSelections();
+    }
+    else {
+        updateScanSelection();
     }
 
     setBusy(false);
