@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libksane\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-02-01 18:48+0000\n"
+"POT-Creation-Date: 2026-12-28 18:37+0000\n"
 "PO-Revision-Date: 2012-06-11 14:10+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer\n"
@@ -329,41 +329,41 @@ msgstr ""
 msgid "Separate color intensity tables"
 msgstr "តារាង​អាំងតង់ស៊ីតេ​ពណ៌​ដោយ​ឡែក"
 
-#: ksanewidget_p.cpp:1000
+#: ksanewidget_p.cpp:1015
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Transparency"
 msgstr "ភាព​​ថ្លា"
 
-#: ksanewidget_p.cpp:1002
+#: ksanewidget_p.cpp:1017
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Negative"
 msgstr "បដិសេធ"
 
-#: ksanewidget_p.cpp:1050
+#: ksanewidget_p.cpp:1065
 #, kde-format
 msgid "Next scan starts in %1 s."
 msgstr ""
 
-#: ksanewidget_p.cpp:1063
+#: ksanewidget_p.cpp:1078
 #, kde-format
 msgctxt "@title:window"
 msgid "General Error"
 msgstr ""
 
-#: ksanewidget_p.cpp:1066
+#: ksanewidget_p.cpp:1081
 #, kde-format
 msgctxt "@title:window"
 msgid "Information"
 msgstr ""
 
-#: ksanewidget_p.cpp:1148
+#: ksanewidget_p.cpp:1163
 #, kde-format
 msgid "Custom"
 msgstr ""
 
-#: ksanewidget_p.cpp:1173
+#: ksanewidget_p.cpp:1188
 #, kde-format
 msgctxt "Page size landscape"
 msgid " Landscape"

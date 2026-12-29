@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-02-01 18:48+0000\n"
+"POT-Creation-Date: 2026-12-28 18:37+0000\n"
 "PO-Revision-Date: 2024-04-22 16:05\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -322,41 +322,41 @@ msgstr "伽马校正表。在彩色模式下，此选项将同时对红、绿、
 msgid "Separate color intensity tables"
 msgstr "拆分颜色亮度表"
 
-#: ksanewidget_p.cpp:1000
+#: ksanewidget_p.cpp:1015
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Transparency"
 msgstr "透明度"
 
-#: ksanewidget_p.cpp:1002
+#: ksanewidget_p.cpp:1017
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Negative"
 msgstr "负片"
 
-#: ksanewidget_p.cpp:1050
+#: ksanewidget_p.cpp:1065
 #, kde-format
 msgid "Next scan starts in %1 s."
 msgstr "下一次扫描将在 %1 秒后开始。"
 
-#: ksanewidget_p.cpp:1063
+#: ksanewidget_p.cpp:1078
 #, kde-format
 msgctxt "@title:window"
 msgid "General Error"
 msgstr "常规错误"
 
-#: ksanewidget_p.cpp:1066
+#: ksanewidget_p.cpp:1081
 #, kde-format
 msgctxt "@title:window"
 msgid "Information"
 msgstr "信息"
 
-#: ksanewidget_p.cpp:1148
+#: ksanewidget_p.cpp:1163
 #, kde-format
 msgid "Custom"
 msgstr "自定义"
 
-#: ksanewidget_p.cpp:1173
+#: ksanewidget_p.cpp:1188
 #, kde-format
 msgctxt "Page size landscape"
 msgid " Landscape"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extragear-libs/libksane.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-02-01 18:48+0000\n"
+"POT-Creation-Date: 2026-12-28 18:37+0000\n"
 "PO-Revision-Date: 2007-09-18 05:53-0500\n"
 "Last-Translator: Kevin Scannell <kscanne@gmail.com>\n"
 "Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
@@ -318,41 +318,41 @@ msgstr ""
 msgid "Separate color intensity tables"
 msgstr "Dealaigh táblaí déine datha"
 
-#: ksanewidget_p.cpp:1000
+#: ksanewidget_p.cpp:1015
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Transparency"
 msgstr "Trédhearcacht"
 
-#: ksanewidget_p.cpp:1002
+#: ksanewidget_p.cpp:1017
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Negative"
 msgstr "Diúltach"
 
-#: ksanewidget_p.cpp:1050
+#: ksanewidget_p.cpp:1065
 #, kde-format
 msgid "Next scan starts in %1 s."
 msgstr ""
 
-#: ksanewidget_p.cpp:1063
+#: ksanewidget_p.cpp:1078
 #, kde-format
 msgctxt "@title:window"
 msgid "General Error"
 msgstr ""
 
-#: ksanewidget_p.cpp:1066
+#: ksanewidget_p.cpp:1081
 #, kde-format
 msgctxt "@title:window"
 msgid "Information"
 msgstr ""
 
-#: ksanewidget_p.cpp:1148
+#: ksanewidget_p.cpp:1163
 #, kde-format
 msgid "Custom"
 msgstr ""
 
-#: ksanewidget_p.cpp:1173
+#: ksanewidget_p.cpp:1188
 #, kde-format
 msgctxt "Page size landscape"
 msgid " Landscape"

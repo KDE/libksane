@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libksane\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-02-01 18:48+0000\n"
+"POT-Creation-Date: 2026-12-28 18:37+0000\n"
 "PO-Revision-Date: 2021-11-24 00:03+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -335,41 +335,41 @@ msgstr ""
 msgid "Separate color intensity tables"
 msgstr "Separa le tabelle di intensità dei colori"
 
-#: ksanewidget_p.cpp:1000
+#: ksanewidget_p.cpp:1015
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Transparency"
 msgstr "Trasparenza"
 
-#: ksanewidget_p.cpp:1002
+#: ksanewidget_p.cpp:1017
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Negative"
 msgstr "Negativo"
 
-#: ksanewidget_p.cpp:1050
+#: ksanewidget_p.cpp:1065
 #, kde-format
 msgid "Next scan starts in %1 s."
 msgstr "La prossima scansione inizia tra %1 s."
 
-#: ksanewidget_p.cpp:1063
+#: ksanewidget_p.cpp:1078
 #, kde-format
 msgctxt "@title:window"
 msgid "General Error"
 msgstr "Errore generale"
 
-#: ksanewidget_p.cpp:1066
+#: ksanewidget_p.cpp:1081
 #, kde-format
 msgctxt "@title:window"
 msgid "Information"
 msgstr "Informazioni"
 
-#: ksanewidget_p.cpp:1148
+#: ksanewidget_p.cpp:1163
 #, kde-format
 msgid "Custom"
 msgstr "Personalizzato"
 
-#: ksanewidget_p.cpp:1173
+#: ksanewidget_p.cpp:1188
 #, kde-format
 msgctxt "Page size landscape"
 msgid " Landscape"

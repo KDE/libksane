@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libksane\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-02-01 18:48+0000\n"
+"POT-Creation-Date: 2026-12-28 18:37+0000\n"
 "PO-Revision-Date: 2022-11-27 11:36+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -331,41 +331,41 @@ msgstr ""
 msgid "Separate color intensity tables"
 msgstr "ფერის ინტენსივობის ცხრილების გაცალკევება"
 
-#: ksanewidget_p.cpp:1000
+#: ksanewidget_p.cpp:1015
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Transparency"
 msgstr "გამჭვირვალე"
 
-#: ksanewidget_p.cpp:1002
+#: ksanewidget_p.cpp:1017
 #, kde-format
 msgctxt "This is compared to the option string returned by sane"
 msgid "Negative"
 msgstr "უარყოფითი"
 
-#: ksanewidget_p.cpp:1050
+#: ksanewidget_p.cpp:1065
 #, kde-format
 msgid "Next scan starts in %1 s."
 msgstr "შემდეგი სკანირება %1 წამში დაიწყება."
 
-#: ksanewidget_p.cpp:1063
+#: ksanewidget_p.cpp:1078
 #, kde-format
 msgctxt "@title:window"
 msgid "General Error"
 msgstr "ზოგადი შეცდომა"
 
-#: ksanewidget_p.cpp:1066
+#: ksanewidget_p.cpp:1081
 #, kde-format
 msgctxt "@title:window"
 msgid "Information"
 msgstr "ინფორმაცია"
 
-#: ksanewidget_p.cpp:1148
+#: ksanewidget_p.cpp:1163
 #, kde-format
 msgid "Custom"
 msgstr "ხელით"
 
-#: ksanewidget_p.cpp:1173
+#: ksanewidget_p.cpp:1188
 #, kde-format
 msgctxt "Page size landscape"
 msgid " Landscape"
